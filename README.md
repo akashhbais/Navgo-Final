@@ -1,3 +1,3 @@
 # Navgo
 
-Trigger deployement testing.
+Spring Boot backend for Navgo project.
